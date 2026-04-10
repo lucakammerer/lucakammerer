@@ -16,7 +16,7 @@
 ## Current Projects
 
 - **[Brainpoke](https://github.com/lucakammerer)** - AI-first spaced repetition app. Chat-first UX, knowledge extraction, smart push notifications
-- **[Langeum](https://langeum.com)** - Customer communication platform for businesses (App Store & Play Store)
+- **[Langeum](https://langeum.app)** - Customer communication platform for businesses (App Store & Play Store)
 - **[Young Founders Network](https://youngfounders.network)** - Community platform & member app for young entrepreneurs
 - **[Odin](https://github.com/lucakammerer/Odin)** - Game engine built from scratch in C++
 - **[Xeroti](https://github.com/lucakammerer/xeroti)** - Photo-to-pixel-art converter for WLED displays (Flutter)
@@ -29,7 +29,7 @@
 - **3x finalist** StartupTeens
 - **Finalist** Jugend Gruendet
 - **YEEP Scholar** at NXTGN (2025)
-- **Young Founders Network** member (2024)
+- **Young Founders Network** Tech Lead (2024)
 
 ## What I'm Doing
 
