@@ -29,7 +29,7 @@
 - **3x finalist** StartupTeens
 - **Finalist** Jugend Gruendet
 - **YEEP Scholar** at NXTGN (2025)
-- **Young Founders Network** Tech Lead (2024)
+- **Young Founders Network** Tech Lead (2025)
 
 ## What I'm Doing
 
