@@ -28,13 +28,12 @@
 - **3x finalist** StartupTeens
 - **Finalist** Jugend Gruendet
 - **YEEP Scholar** at NXTGN (2025)
-- **Young Founders Network** Board Member (since late May 2026)
+- **Young Founders Network** Operations Board Member (since late May 2026)
 
 ## What I'm Doing
 
 - Building **[synch.chat](https://synch.chat)** - connecting conversations across WhatsApp communities
-- Running **Langeum** - customer communication platform, live in production
-- Studying at **Montessori Zentrum ANGELL**, Freiburg
+- Serving on the **[Young Founders Network](https://youngfounders.network) Operations Board** - responsible for Finance & Legal, People & Culture, and Tech
 - Helping companies with web development & IT infrastructure
 
 ## Connect
