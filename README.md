@@ -15,7 +15,7 @@
 
 ## Current Projects
 
-- **[Brainpoke](https://github.com/lucakammerer)** - AI-first spaced repetition app. Chat-first UX, knowledge extraction, smart push notifications
+- **[synch.chat](https://synch.chat)** - WhatsApp infrastructure that keeps conversations synchronized across community groups
 - **[Langeum](https://langeum.app)** - Customer communication platform for businesses (App Store & Play Store)
 - **[Young Founders Network](https://youngfounders.network)** - Community platform & member app for young entrepreneurs
 - **[Odin](https://github.com/lucakammerer/Odin)** - Game engine built from scratch in C++
@@ -29,11 +29,11 @@
 - **3x finalist** StartupTeens
 - **Finalist** Jugend Gruendet
 - **YEEP Scholar** at NXTGN (2025)
-- **Young Founders Network** Tech Lead (2025)
+- **Young Founders Network** Board Member (since late May 2026)
 
 ## What I'm Doing
 
-- Building **Brainpoke** - rethinking how people learn with AI-driven spaced repetition
+- Building **[synch.chat](https://synch.chat)** - connecting conversations across WhatsApp communities
 - Running **Langeum** - customer communication platform, live in production
 - Studying at **Montessori Zentrum ANGELL**, Freiburg
 - Helping companies with web development & IT infrastructure
