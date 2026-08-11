@@ -21,7 +21,6 @@
 - **[Odin](https://github.com/lucakammerer/Odin)** - Game engine built from scratch in C++
 - **[Xeroti](https://github.com/lucakammerer/xeroti)** - Photo-to-pixel-art converter for WLED displays (Flutter)
 - **[W3Tool](https://github.com/lucakammerer/W3Tool)** - Productivity tools for the web
-- **[Obsthof Kammerer](https://obsthof-kammerer.de)** - Family orchard website & IT infrastructure
 
 ## Recognition
 
