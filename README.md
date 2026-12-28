@@ -1,4 +1,4 @@
-# Luca Kammerer
+# Hi, I'm Luca 👋
 
 I study computer science at TU Munich and build software, mostly tools I need myself. I started coding at 13 and founded my first company at 16.
 
