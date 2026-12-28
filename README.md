@@ -1,44 +1,22 @@
-# Hi, I'm Luca
+# Luca Kammerer
 
-**Germany** | **Founder & Builder** | **Student**
+I study computer science at TU Munich and build software, mostly tools I need myself. I started coding at 13 and founded my first company at 16.
 
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Supabase](https://img.shields.io/badge/-Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+## Projects
 
-> Coding since 13, founded my first company at 16. Building AI-powered products and shipping across web, mobile & desktop.
+- [Fermate](https://github.com/lucakammerer/fermate): a notes app with built-in flashcards that plans your reviews up to the exam. [Try it](https://fermate.lucakammerer.de/en)
+- [Lagune](https://github.com/lucakammerer/lagune): keeps a folder in sync across Linux computers, through your own server. [Try it](https://lagune.lucakammerer.de/en)
+- [AdminRights](https://github.com/lucakammerer/adminrights): AI agents that turn a public tender into a signed bid. 1st place out of 32 teams.
+- [synch.chat](https://synch.chat): an AI agent that moderates and connects WhatsApp groups.
+- [mockabi](https://www.mockabi.de): an AI examiner for the oral Abitur.
+- [Voz extensions](https://github.com/lucakammerer/voz-extensions): add-ons for Voz, a local dictation app for the Mac.
 
-## Current Projects
+## From 2022
 
-- **[synch.chat](https://synch.chat)** - WhatsApp infrastructure that keeps conversations synchronized across community groups
-- **[Langeum](https://langeum.app)** - Customer communication platform for businesses (App Store & Play Store)
-- **[Young Founders Network](https://youngfounders.network)** - Community platform & member app for young entrepreneurs
-- **[Odin](https://github.com/lucakammerer/Odin)** - Game engine built from scratch in C++
-- **[Xeroti](https://github.com/lucakammerer/xeroti)** - Photo-to-pixel-art converter for WLED displays (Flutter)
-- **[W3Tool](https://github.com/lucakammerer/W3Tool)** - Productivity tools for the web
+- [Odin](https://github.com/lucakammerer/Odin): a small game engine in C++.
+- [Xeroti](https://github.com/lucakammerer/xeroti): turns a photo into pixel art for WLED light panels.
+- [W3Tool](https://github.com/lucakammerer/W3Tool): small everyday tools for the browser.
 
-## Recognition
+I'm also on the board of the [Young Founders Network](https://youngfounders.network), where I built most of the platform.
 
-- **2nd place** Startup-Teens Challenge, Berlin
-- **3x finalist** StartupTeens
-- **Finalist** Jugend Gruendet
-- **YEEP Scholar** at NXTGN (2025)
-- **Young Founders Network** Operations Board Member (since late May 2026)
-
-## What I'm Doing
-
-- Building **[synch.chat](https://synch.chat)** - connecting conversations across WhatsApp communities
-- Serving on the **[Young Founders Network](https://youngfounders.network) Operations Board** - responsible for Finance & Legal, People & Culture, and Tech
-- Helping companies with web development & IT infrastructure
-
-## Connect
-
-[![Website](https://img.shields.io/badge/-lucakammerer.de-FF5722?style=flat-square&logo=google-chrome&logoColor=white)](https://lucakammerer.de)
-[![LinkedIn](https://img.shields.io/badge/-Luca_Kammerer-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luca-kammerer-571319203)
-[![Instagram](https://img.shields.io/badge/-@lucakammerer54-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/lucakammerer54)
-[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/lucakammerer)
+More at [lucakammerer.de](https://lucakammerer.de) and on [LinkedIn](https://www.linkedin.com/in/luca-kammerer-571319203).
